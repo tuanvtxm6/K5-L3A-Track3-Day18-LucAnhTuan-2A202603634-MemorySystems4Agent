@@ -2,7 +2,7 @@
 
 ## Thông tin và cách tái hiện
 
-- Họ và tên: Luc Anh Tuan
+- Họ và tên: Lục Anh Tuấn
 - MSSV: 2A202603634
 - Repo: https://github.com/tuanvtxm6/K5-L3A-Track3-Day18-LucAnhTuan-2A202603634-MemorySystems4Agent
 - Commit code đã chạy để tạo log: `ea03f5f` ("Implement memory lab CP1-CP5 and fix review findings"). Commit sau đó chỉ thêm log và báo cáo, không đổi code.
